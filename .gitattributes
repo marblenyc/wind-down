@@ -1,0 +1,4 @@
+# Normalize line endings. Shell scripts must be LF or they break on POSIX.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.sh text eol=lf
